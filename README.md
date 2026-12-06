@@ -179,3 +179,4 @@ mvn -B test -Dtest=PriceServiceTest,BinanceClientTest,PriceSchedulerTest
 ```
 
 GitHub Actions запускает `mvn verify` на Java 17 при push и pull request.
+# binance-price-service
